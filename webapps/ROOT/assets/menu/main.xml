@@ -9,7 +9,7 @@
   </menu>
   <menu label="Lexicon" match="local-epidoc-index-display" />
   <!--<menu label="Texts" match="local-tei-index-display"/>-->
-  <menu label="Book chapters">
+  <!--<menu label="Book chapters">
     <menu label="I. Attic Tragedy">
       <item label="Introduction" match="local-epidoc-display-html" params="trag_00_intro"/>
       <menu label="Aeschylos">
@@ -143,7 +143,7 @@
       </menu>
       <item label="Bibliography" match="local-epidoc-display-html" params="hom_43_bibliography"/>
     </menu>
-  </menu>
+  </menu>-->
   <menu label="Bibliography" match="local-tei-display-html" params="bibliography"/>
   <menu label="Indices">
     <item label="Ancient sources" match="local-index-display-html" params="epidoc sources"/>
