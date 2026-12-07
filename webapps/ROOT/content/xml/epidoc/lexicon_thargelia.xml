@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
     
     <teiHeader>
@@ -52,12 +52,10 @@
                  <div type="textpart" n="2">
                     <head>Etymology</head>
                      
-                     <p>Its name is derived from a stew of first fruits—cooked in a pot called <foreign xml:lang="grc">θάργηλια</foreign>—offered to Apollo during the festival (<rs key="action">offering</rs>).</p>
+                     <p>Its name is derived from a stew of first fruits—cooked in a pot called <foreign xml:lang="grc">θάργηλια</foreign>—offered to Apollo during the festival (<rs type="action">offering</rs>).</p>
                      
-                </div>
-                
-                <div type="text">
-
+                </div> 
+               
                 <div type="textpart" n="3">
                     <head>Testimonies</head>
                 
@@ -65,9 +63,9 @@
                     
                     <quote>ἑορτή ἐστι τὰ Θαργήλια, ἄγεται δὲ Θαργηλιῶνι μηνὶ, ὅς ἐστιν ἱερὸς Ἀπόλλωνος</quote>(<ref corresp="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2013.01.0002%3Aletter%3Dq%3Aentry%3Dthargelia"></ref>).</p>
 
-                    <p>According to <ref type="author">Diogenes Laertius</ref> the festival was placed on the days when tradition collocated the respective births of Artemis and Apollo, to whom the festival was dedicated (<ref corresp="http://www.perseus.tufts.edu/hopper/text?doc=urn:cts:greekLit:tlg0004.tlg001.perseus-grc1:2"></ref> <rs key="deity">divinities</rs>).</p>
+                    <p>According to <ref type="author">Diogenes Laertius</ref> the festival was placed on the days when tradition collocated the respective births of Artemis and Apollo, to whom the festival was dedicated (<ref corresp="http://www.perseus.tufts.edu/hopper/text?doc=urn:cts:greekLit:tlg0004.tlg001.perseus-grc1:2"></ref> <rs type="deity">divinities</rs>).</p>
 
-                    <p>On the first day of this festival, a purificatory rite took place. It involved the ritual expulsion of two <foreign xml:lang="grc">φαρμακοί</foreign> who were previously maintained at public expense (<rs key="practice">religious practice</rs>).</p>
+                    <p>On the first day of this festival, a purificatory rite took place. It involved the ritual expulsion of two <foreign xml:lang="grc">φαρμακοί</foreign> who were previously maintained at public expense (<rs type="practice">religious practice</rs>).</p>
 
                     <p>The connection between the <foreign xml:lang="grc">φαρμακός</foreign> and the Athenian festival of <foreign xml:lang="grc">Θαργήλια</foreign> is firstly attested in fragment 104 W2 of <ref type="author">Hipponax</ref>, in which a fight and perhaps some sexual practices were mentioned, but unfortunately the precise content of the iamb is largely uncertain as its main witness is the fragmentary P.Oxy. XVIII 2175 (<ref corresp="https://papyri.info/dclp/6020"></ref>).</p>
 
@@ -82,7 +80,7 @@
                         <quote>‘Φαρμακός’: Λυσίας ἐν τῷ κατ ̓ Ἀνδοκίδου ἀσεβείας, εἰ γνήσιος. δύο ἄνδρας Ἀθήνησιν ἐξῆγον καθάρσια ἐσομένους τῆς πόλεως ἐν τοῖς Θαργηλίοις, ἕνα μὲν ὑπὲρ τῶν ἀνδρῶν, ἕνα δὲ ὑπὲρ τῶν γυναικῶν. ὅτι δὲ ὄνομα κύριόν ἐστιν ὁ Φαρμακός, ἱερὰς δὲ φιάλας τοῦ Ἀπόλλωνος κλέψας, ἁλοὺς ὑπὸ τῶν περὶ τὸν Ἀχιλλέα κατελεύσθη, καὶ τὰ τοῖς Θαργηλίοις ἀγόμενα τούτων ἀπομιμήματά ἐστιν, Ἴστρος ἐν ά τῶν Ἀπόλλωνος ἐπιφανειῶν εἴρηκεν.</quote>(<ref corresp="https://books.google.it/books?id=0o1fAAAAMAAJ&amp;pg=PA298&amp;lpg=PA298"></ref>).
                     </p>
 
-                    <p><ref type="author">Harpocration</ref> immediately refers to the <title>sixth oration</title> of <ref type="author">Lysias</ref> in which the defendant is described as a criminal whose presence in the city cannot be tolerated. Indeed, Andocides, guilty of impiety, must be expelled like a scapegoat in order to prevent the spread of his contamination within the community. The lemma then continues noticing that during <foreign xml:lang="grc">Θαργήλια</foreign> two men, symbolizing the whole Athenian citizenry, were expelled and one of them was probably dressed as a woman (<rs key="clothing">clothing</rs>).</p>
+                    <p><ref type="author">Harpocration</ref> immediately refers to the <title>sixth oration</title> of <ref type="author">Lysias</ref> in which the defendant is described as a criminal whose presence in the city cannot be tolerated. Indeed, Andocides, guilty of impiety, must be expelled like a scapegoat in order to prevent the spread of his contamination within the community. The lemma then continues noticing that during <foreign xml:lang="grc">Θαργήλια</foreign> two men, symbolizing the whole Athenian citizenry, were expelled and one of them was probably dressed as a woman (<rs type="clothing">clothing</rs>).</p>
 
                     <p>It is important to notice that the female costume attested in <ref type="author">Harpocration</ref> contrasts with the note of the lexicographer <ref type="author">Hesychius</ref>, who probably lived during the fifth century AD in Alexandria. Indeed, in his <foreign xml:lang="grc">Λεξικόν</foreign> he does not admit the presence of two men but of a man and a woman: <quote>Φαρμακοί: καθαρτήριοι. περικαθαίροντες τὰς πόλεις, ἀνὴρ καὶ γυνή</quote>(<ref corresp="https://el.wikisource.org/wiki/Γλώσσαι/Φ"></ref>). Harpocration also tried to reconstruct the etymology of the word <foreign xml:lang="grc">φαρμακός</foreign>: there was a mythological character whose name was <foreign xml:lang="grc">Φαρμακός</foreign>, who, guilty of robbing some objects consecrated to Apollo, was stoned to death. According to this interpretation, the practice of lynching the <foreign xml:lang="grc">φαρμακός</foreign> merely retraced this mythical event.</p>
 
@@ -93,7 +91,7 @@
 
                         <quote>ἔθος ἦν ἐν Ἀθήναις φαρμάκους ἄγειν δύο, τὸν μὲν ὑπὲρ ἀνδρῶν, τὸν δὲ ὑπὲρ γυναικῶν, πρὸς τὸν καθαρμὸν ἀγομένους. καὶ ὁ μὲν τῶν ἀνδρῶν μελαίνας ἰσχάδας περὶ τὸν τράχηλον εἶχε, λευκὰς δ’ ἅτερος. συβάκχοι δέ φησιν ὠνομάζοντο. τὸ δὲ καθάρσιον τοῦτο λοιμικῶν νόσων ἀποτροπιασμὸς ἦν, λαβὸν τὴν ἀρχὴν ἀπὸ Ἀνδρόγεω τοῦ Κρητός, οὗ τεθνηκότος ἐν ταῖς Ἀθήναις παρανόμως τὴν λοιμικὴν ενόσησαν οἱ Ἀθηναῖοι νόσον, καὶ ἐκράτει τὸ ἔθος ἀεὶ καθαίρειν τὴν πόλιν τοῖς φαρμακοῖς.</quote>
 
-                    <p>In this source, as well in the previous one, two <foreign xml:lang="grc">φαρμακοί</foreign> were mentioned, representing the male and female citizens. They were adorned differently, with a necklace of black figs for the male <foreign xml:lang="grc">φαρμακός</foreign> and a necklace of white figs for the female one. <rs key="adornments">(Adornments)</rs> It is also necessary to highlight the different etiological cause for the development of <foreign xml:lang="grc">Θαργήλια</foreign> established by <ref type="author">Photius</ref>/<ref type="author">Helladius</ref> in contrast with what is said by <ref type="author">Hesychius</ref>/<ref type="author">Harpocration</ref>.</p>
+                    <p>In this source, as well in the previous one, two <foreign xml:lang="grc">φαρμακοί</foreign> were mentioned, representing the male and female citizens. They were adorned differently, with a necklace of black figs for the male <foreign xml:lang="grc">φαρμακός</foreign> and a necklace of white figs for the female one. <rs type="adornments">(Adornments)</rs> It is also necessary to highlight the different etiological cause for the development of <foreign xml:lang="grc">Θαργήλια</foreign> established by <ref type="author">Photius</ref>/<ref type="author">Helladius</ref> in contrast with what is said by <ref type="author">Hesychius</ref>/<ref type="author">Harpocration</ref>.</p>
                     
                     <p><ref type="author">Photius</ref> stated that this festival originated not from the theft by <foreign xml:lang="grc">Φαρμακός</foreign> but from the killing of Minos' son, Androgeus of Crete. However, as it has been observed, almost all sources testify the presence of two <foreign xml:lang="grc">φαρμακοί</foreign> for the Athenian rite of <foreign xml:lang="grc">Θαργήλια</foreign>. It would therefore seem somewhat illogical to suppose the presence of two people to recall the theft made by a single one. Instead, it would be more appropriate to connect this latter explanation to the Ionian context for which sources suggest the presence of a single <foreign xml:lang="grc">φαρμακός</foreign>. For the Athenian rite the most appropriate myth would seem to be that of Androgeus of Crete, whose death was caused by the entire community of Athens. For this reason, the entire citizenry, both male and female, had to be represented in this ritual.</p>
 
@@ -105,9 +103,9 @@
 
                     <quote>ἑορτὴ ̓Αρτέμιδος καὶ ̓Απόλλωνος. καὶ μὴν Θαργηλιών. καὶ ὁ τῶν σπερμάτων μεστὸς χύτρος ἱεροῦ ἑψέματος. ἥψουν δ' ἐν αὐτῆ ἀπαρχὰς τῶ θεῶ τῶν πεφηνότων καρπῶν, ὀνομαζόμενον ἀπὸ τοῦ θέρειν τὴν γῆν [...]. ἵσταντο δὲ ἐν αὐτῆ καὶ χοροί. καὶ ἀγαθῶν Θαργήλια.</quote>
 
-                    <p>The sources agree in attributing this festival to those celebrated in honor of Apollo (<title>Suda</title> suggests the possibility that it was dedicated also to his sister Artemis). Both lexicons place this celebration in the month of <foreign xml:lang="grc">θαργηλιών</foreign> and they mention a pot in which a stew of first fruits from the first harvest was cooked as offering to the god <rs key="offering">(Offering)</rs>. <title>Suda</title> also reports a greeting pronounced during <foreign xml:lang="grc">Θαργήλια</foreign> <rs key="speech_acts">(Speech Acts)</rs> and informs us that during that occasion there was also a choral contest, also mentioned by <ref type="author">Photius</ref><rs key="ritual_practices">(Ritual Pratices)</rs>.</p>
+                    <p>The sources agree in attributing this festival to those celebrated in honor of Apollo (<title>Suda</title> suggests the possibility that it was dedicated also to his sister Artemis). Both lexicons place this celebration in the month of <foreign xml:lang="grc">θαργηλιών</foreign> and they mention a pot in which a stew of first fruits from the first harvest was cooked as offering to the god <rs type="offering">(Offering)</rs>. <title>Suda</title> also reports a greeting pronounced during <foreign xml:lang="grc">Θαργήλια</foreign> <rs type="speech_acts">(Speech Acts)</rs> and informs us that during that occasion there was also a choral contest, also mentioned by <ref type="author">Photius</ref><rs type="ritual_practices">(Ritual Pratices)</rs>.</p>
 
-                    <p>After the purification rite - necessary to celebrate properly a festival connected to agriculture - on the second day of the <foreign xml:lang="grc">Θαργήλια</foreign> a procession <rs key="religious_practices">(Religious practices)</rs> was held to the naos of Apollo Pythion, likely located near the valley of Ilissus <rs key="buildings">(Buildings)</rs>. During this celebration, also a branch of laurel, called <foreign xml:lang="grc">εἰρεσιώνη</foreign>, was carried, symbolizing seasonal renewal after the harsh winter period <rs key="objects">(Objects)</rs>.</p>
+                    <p>After the purification rite - necessary to celebrate properly a festival connected to agriculture - on the second day of the <foreign xml:lang="grc">Θαργήλια</foreign> a procession <rs type="religious_practices">(Religious practices)</rs> was held to the naos of Apollo Pythion, likely located near the valley of Ilissus <rs type="buildings">(Buildings)</rs>. During this celebration, also a branch of laurel, called <foreign xml:lang="grc">εἰρεσιώνη</foreign>, was carried, symbolizing seasonal renewal after the harsh winter period <rs type="objects">(Objects)</rs>.</p>
 
                     <p>This πομπή is clearly described by neoplatonic philosopher <ref type="author">Porphyry</ref> in <title>Περὶ ἀποχῆς ἐμψύχων</title> (II, 7). Speaking of offerings brought to the divinities, he lists those paid during Θαργήλια:</p>
 
@@ -144,7 +142,7 @@
                         <l n="3">καὶ χυλιχ ̓ εὐζώροιο οἴνου ἵνα μεθύουσα καθεὕδῃ.</l> </quote>
 
                     
-                    <p>After having mentioned the main sources on <foreign xml:lang="grc">εἰρεσιώνη</foreign>, it would be useful to summarize what has emerged: the <foreign xml:lang="grc">εἰρεσιώνη</foreign> consisted of branches of olive or laurel carried in a procession for Apollo by a <foreign xml:lang="grc">παῖς ἀμφιθαλὴς</foreign> <rs key="individuals">(Individuals)</rs> a boy with both parents still alive. These branches were probably arranged as garlands to which figs, dried fruits, well-cooked bread, amphoras of oil, honey or wine, as well as fruits of all kinds were attached with ribbons of white and red (or only white) wool (<rs key="offering">Offering</rs>). During this procession, a chant was sung, (<rs key="speach_acts">Speach acts</rs>) praising the abundance that the <foreign xml:lang="grc">εἰρεσιώνη</foreign> was supposed to bring. Subsequently, these branches were sprinkled with wine, attached to the doors of houses for a year and then replaced every year with new flourishing <foreign xml:lang="grc">εἰρεσιώναι</foreign>. The cathartic value linked to the plant is evident: following the advice of a non-specified oracle, whenever there was a famine or a pestilence, the Athenians used to offer an <foreign xml:lang="grc">εἰρεσιώνη</foreign> to Apollo (<rs key="offering">Offering</rs>). This usage is fully in line with the figure of the scapegoat. The apotropaic function linked to <foreign xml:lang="grc">Θαργήλια</foreign>, therefore, was also realized also through the procession with the <foreign xml:lang="grc">εἰρεσιώνη</foreign>. This plant had the function of purifying the land, ensuring proper soil regeneration and promoting the abundance for the future harvest. Just as the <foreign xml:lang="grc">φαρμακός</foreign> guaranteed the purity of the social group of citizens, so the <foreign xml:lang="grc">εἰρεσιώνη</foreign> ensured the fertility and purity of the land of Athens. Such a value confirms the words of <ref type="author">Aelian</ref>, who in <title>Varia Historia</title> asserts that the sixth day of the month of <foreign xml:lang="grc">Thargelion</foreign> brings benefits not only to the Athenians but also to many others (<ref corresp="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:2008.01.0591:book=2:chapter=25"></ref>).</p>
+                    <p>After having mentioned the main sources on <foreign xml:lang="grc">εἰρεσιώνη</foreign>, it would be useful to summarize what has emerged: the <foreign xml:lang="grc">εἰρεσιώνη</foreign> consisted of branches of olive or laurel carried in a procession for Apollo by a <foreign xml:lang="grc">παῖς ἀμφιθαλὴς</foreign> <rs type="individuals">(Individuals)</rs> a boy with both parents still alive. These branches were probably arranged as garlands to which figs, dried fruits, well-cooked bread, amphoras of oil, honey or wine, as well as fruits of all kinds were attached with ribbons of white and red (or only white) wool (<rs type="offering">Offering</rs>). During this procession, a chant was sung, (<rs type="speach_acts">Speach acts</rs>) praising the abundance that the <foreign xml:lang="grc">εἰρεσιώνη</foreign> was supposed to bring. Subsequently, these branches were sprinkled with wine, attached to the doors of houses for a year and then replaced every year with new flourishing <foreign xml:lang="grc">εἰρεσιώναι</foreign>. The cathartic value linked to the plant is evident: following the advice of a non-specified oracle, whenever there was a famine or a pestilence, the Athenians used to offer an <foreign xml:lang="grc">εἰρεσιώνη</foreign> to Apollo (<rs type="offering">Offering</rs>). This usage is fully in line with the figure of the scapegoat. The apotropaic function linked to <foreign xml:lang="grc">Θαργήλια</foreign>, therefore, was also realized also through the procession with the <foreign xml:lang="grc">εἰρεσιώνη</foreign>. This plant had the function of purifying the land, ensuring proper soil regeneration and promoting the abundance for the future harvest. Just as the <foreign xml:lang="grc">φαρμακός</foreign> guaranteed the purity of the social group of citizens, so the <foreign xml:lang="grc">εἰρεσιώνη</foreign> ensured the fertility and purity of the land of Athens. Such a value confirms the words of <ref type="author">Aelian</ref>, who in <title>Varia Historia</title> asserts that the sixth day of the month of <foreign xml:lang="grc">Thargelion</foreign> brings benefits not only to the Athenians but also to many others (<ref corresp="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:2008.01.0591:book=2:chapter=25"></ref>).</p>
             
   </div>
                        
@@ -155,27 +153,27 @@
     <p>Ael. VH (2, 25) <ref corresp="https://penelope.uchicago.edu/aelian/varhist2.html#chap25"></ref></p>
     <p>D.L. (2.5.44) <ref corresp="https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0004.tlg001.perseus-grc2:2.5.44"></ref></p>
     <p>D.L. (3.1.2) <ref corresp="https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0004.tlg001.perseus-grc2:3.1.2"></ref></p>
-    <p>EM (v. εἰρεσιώνη) <ref corresp=""></ref></p>
-    <p>Eust., ad Il. XXII, 496 <ref corresp=""></ref></p>
-    <p>Harp. (see Θαργήλια) <ref corresp=""></ref></p>
-    <p>Harp. (see φαρμακός) <ref corresp=""></ref></p>
-    <p>Hsch. (see Θαργήλια) <ref corresp=""></ref></p>
-    <p>Hsch. (see φαρμακός) <ref corresp=""></ref></p>
+    <p>EM (v. εἰρεσιώνη) <ref></ref></p>
+    <p>Eust., ad Il. XXII, 496 <ref></ref></p>
+    <p>Harp. (see Θαργήλια) <ref></ref></p>
+    <p>Harp. (see φαρμακός) <ref></ref></p>
+    <p>Hsch. (see Θαργήλια) <ref></ref></p>
+    <p>Hsch. (see φαρμακός) <ref></ref></p>
     <p>Hippon. (fr. 104 W2.) <ref corresp="http://www.poesialatina.it/_ns/greek/testi/Hipponax/Fragmenta.html"></ref></p>
-    <p>Phot., Bibl. (7, 534a) <ref corresp=""></ref></p>
-    <p>Plu., Thes. (XXII, 4-7) <ref corresp=""></ref></p>
+    <p>Phot., Bibl. (7, 534a) <ref></ref></p>
+    <p>Plu., Thes. (XXII, 4-7) <ref></ref></p>
     <p>P.Oxy. XVIII 2175 <ref corresp="https://papyri.info/dclp/60201"></ref></p>
-    <p>Porphyr. Abstin. (2, 7) <ref corresp=""></ref></p>
-    <p>Schol. ad Eq. 729 <ref corresp=""></ref></p>
-    <p>Schol. ad Pl. 1054 <ref corresp=""></ref></p>
-    <p>Suid. (see Θαργήλια) <ref corresp=""></ref></p>
-    <p>Suid. (see εἰρεσιώνη) <ref corresp=""></ref></p>
+    <p>Porphyr. Abstin. (2, 7) <ref></ref></p>
+    <p>Schol. ad Eq. 729 <ref></ref></p>
+    <p>Schol. ad Pl. 1054 <ref></ref></p>
+    <p>Suid. (see Θαργήλια) <ref></ref></p>
+    <p>Suid. (see εἰρεσιώνη) <ref></ref></p>
 </div>
                  
                     <div type="textpart" n="5">
                     <head>Discussion / Interpretation</head>
       
-                    <p><foreign xml:lang="grc">Θαργήλια</foreign> was a <rs key="festival">purification festival</rs>, an overall social and physical regeneration of <rs key="place">Athens</rs> – primarily of the soil and then of the society as a whole – which involved forms of <rs key="practice">ritual expulsion</rs> useful for eliminating the danger of plagues or famines. It occurred during the month <foreign xml:lang="grc">Thargelion</foreign>, which is entirely dedicated to purification, primarily of the city through the rite of the <rs key="practice">φαρμακός</rs> and subsequently also of its poliadic deity through the rites of the <rs key="practice">Καλλυντήρια</rs> and <rs key="festival">Πλυντήρια</rs>, in which the temple and the statue of Athena Polias were cleaned. This time of the year, in fact, precedes the harvest season and therefore requires the utmost attention regarding <rs key="practice">apotropaic rites</rs> and <rs key="practice">auspicious purification</rs> in order to ensure the success of an abundant harvest.</p>
+                    <p><foreign xml:lang="grc">Θαργήλια</foreign> was a <rs type="festival">purification festival</rs>, an overall social and physical regeneration of <rs type="place">Athens</rs> – primarily of the soil and then of the society as a whole – which involved forms of <rs type="practice">ritual expulsion</rs> useful for eliminating the danger of plagues or famines. It occurred during the month <foreign xml:lang="grc">Thargelion</foreign>, which is entirely dedicated to purification, primarily of the city through the rite of the <rs type="practice">φαρμακός</rs> and subsequently also of its poliadic deity through the rites of the <rs type="practice">Καλλυντήρια</rs> and <rs type="festival">Πλυντήρια</rs>, in which the temple and the statue of Athena Polias were cleaned. This time of the year, in fact, precedes the harvest season and therefore requires the utmost attention regarding <rs type="practice">apotropaic rites</rs> and <rs type="practice">auspicious purification</rs> in order to ensure the success of an abundant harvest.</p>
                 </div> 
                     
                     
@@ -194,9 +192,8 @@
                         <p>Uberto Pestalozza, Le Tharghelie ateniesi in «Studi e Materiali di Storia delle Religioni» 6, Roma, 1930–1931.</p>
                         <p>Leonardo Sacco, Il pharmakos nelle fonti antiche e nella Storia delle religioni. Alcune valutazioni critiche in «Mythos [online]» 12, 2018, <ref corresp="http://journals.openedition.org/mythos/325"></ref>, consulted on 30 December 2023.</p>
                         <p>Erika Simon, Festivals of Attica. An Archaeological Commentary, Madison (WI), The University of Wisconsin Press, 1983.</p>
-                    </div>      
+                    </div>
                 </div>    
-            </div>    
         </body>
     </text>
 </TEI>
