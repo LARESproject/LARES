@@ -46,6 +46,13 @@
                 <li>Places: &lt;placeName key=""&gt;</li>
                 <li>Links to TLG, Perseus, LARES entries, bibliography: &lt;ref corresp=""&gt;</li>
               </ul>
+            </p>
+
+            <p>Useful resources:
+              <ul style="text-align:left;margin-left:1em;line-height:2em">
+                <li><a href="../LARES_Conceptual_Markers.pdf">LARES Conceptual Markers</a></li>
+                <li><a href="../LARES_Template_and_Guidelines.pdf">LARES Lexical Entry Template and Guidelines</a></li>
+              </ul>
             </p>  
            </div>
           

@@ -60,6 +60,18 @@
     </map:pipeline>
     
     <map:pipeline>
+      <map:match id="local-lares-conceptual-markers-pdf" pattern="LARES_Conceptual_Markers.pdf">
+        <map:read mime-type="application/pdf" src="../LARES_Conceptual_Markers.pdf" />
+      </map:match>
+    </map:pipeline>
+    
+    <map:pipeline>
+      <map:match id="local-lares-template-and-guidelines-pdf" pattern="LARES_Template_and_Guidelines.pdf">
+        <map:read mime-type="application/pdf" src="../LARES_Template_and_Guidelines.pdf" />
+      </map:match>
+    </map:pipeline>
+    
+    <map:pipeline>
       <map:match id="local-sitemap-xml" pattern="sitemap.xml">
         <map:read mime-type="text/xml" src="../sitemap.xml" />
       </map:match>
