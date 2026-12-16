@@ -23,9 +23,10 @@
   <message key="III. Corpus Platonicum. Corpus Hippocraticum">III. Corpus Platonicum. Corpus Hippocraticum</message>
   <message key="IV. Homer">IV. Homer</message>
   <message key="facet-entry_type">Entry Type</message>
-  <message key="facet-field">Field</message>
-  <message key="facet-realm">Realm Type</message>
-  <message key="facet-realm_subtype">Realm Subtype</message>
+  <message key="facet-realm">Realm - Item</message>
+  <message key="facet-realm_subtype">Realm - Main category</message>
+  <message key="facet-realm_marker">Realm - Conceptual marker</message>
+  <message key="facet-realm_submarker">Realm - Submarker</message>
   <message key="facet-places">Places</message>
   <message key="facet-literary_and_mythological_characters">Literary and Mythological Characters</message>
 </catalogue>

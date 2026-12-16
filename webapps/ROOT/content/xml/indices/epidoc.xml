@@ -31,9 +31,11 @@
         <head>Realms</head>
         <div type="headings">
           <list>
-            <item>Type</item>
-            <item>Subtype</item>
-            <item>Specific term</item>
+            <item>Item</item>
+            <item>Main category</item>
+            <item>Conceptual marker</item>
+            <item>Submarker</item>
+            <item>Element</item>
             <item>References</item>
           </list>
         </div>

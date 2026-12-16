@@ -45,6 +45,8 @@
       <xsl:apply-templates select="arr[@name='language_code']"/>
       <xsl:apply-templates select="str[@name='index_type']" />
       <xsl:apply-templates select="arr[@name='index_item_type']" />
+      <xsl:apply-templates select="arr[@name='index_marker']" />
+      <xsl:apply-templates select="arr[@name='index_submarker']" />
       <xsl:apply-templates select="str[@name='index_attested_form']" />
       <xsl:apply-templates select="str[@name='index_item_role']" />
       <xsl:apply-templates select="arr[@name='index_instance_location']" />
@@ -100,6 +102,26 @@
   <xsl:template match="str[@name='index_type']">
     <td>
       <xsl:value-of select="."/>
+    </td>
+  </xsl:template>
+  
+  <xsl:template match="arr[@name='index_marker']">
+    <td class="medium-column">
+      <ul>
+        <xsl:for-each select="str">
+          <li class="no-bullet"><xsl:value-of select="."/></li>
+        </xsl:for-each>
+      </ul>
+    </td>
+  </xsl:template>
+  
+  <xsl:template match="arr[@name='index_submarker']">
+    <td class="small-column">
+      <ul>
+        <xsl:for-each select="str">
+          <li class="no-bullet"><xsl:value-of select="."/></li>
+        </xsl:for-each>
+      </ul>
     </td>
   </xsl:template>
   

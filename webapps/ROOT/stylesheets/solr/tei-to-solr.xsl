@@ -55,16 +55,6 @@
       <xsl:apply-templates select="." />
     </field>
   </xsl:template>
-  
-  <!--<xsl:template match="tei:rs[@key]" mode="facet_field">
-    <xsl:for-each select="tokenize(@key, ' ')">
-      <xsl:variable name="realm" select="."/>
-      <xsl:variable name="thesaurus" select="document('../../content/lares_framework/resources/thesaurus.xml')/tei:TEI/tei:teiHeader/tei:encodingDesc/tei:classDecl/tei:taxonomy/tei:category[not(ancestor::tei:category)][descendant::tei:category[@xml:id=$realm]]/tei:gloss[@xml:lang='en']"/>
-      <field name="field">
-        <xsl:value-of select="$thesaurus"/>
-      </field>
-    </xsl:for-each>
-  </xsl:template>-->
     
     <xsl:template match="tei:rs[@type]" mode="facet_realm">
         <xsl:for-each select="tokenize(normalize-space(@type), '[\s;]+')">
@@ -84,6 +74,30 @@
         </xsl:for-each>
     </xsl:template>
   
+  <xsl:template match="tei:rs[@key]" mode="facet_realm_marker">
+    <xsl:for-each select="tokenize(normalize-space(@key), '[\s;]+')">
+      <!--<xsl:variable name="marker" select="."/>
+      <xsl:variable name="thesaurus" select="document('../../content/lares_framework/resources/thesaurus.xml')/tei:TEI/tei:teiHeader/tei:encodingDesc/tei:classDecl/tei:taxonomy/tei:category[not(ancestor::tei:category)][descendant::tei:category[@xml:id=$marker]]/tei:gloss[@xml:lang='en']"/>-->
+      <field name="realm_marker">
+        <!--<xsl:value-of select="$thesaurus"/>-->
+          <xsl:value-of select="upper-case(substring(.,1,1))" />
+          <xsl:value-of select="replace(substring(., 2), '_', ' ')" />
+      </field>
+    </xsl:for-each>
+  </xsl:template>
+
+  <xsl:template match="tei:rs[@n]" mode="facet_realm_submarker">
+    <xsl:for-each select="tokenize(@n, '[\s;]+')">
+      <!--<xsl:variable name="submarker" select="."/>
+      <xsl:variable name="thesaurus" select="document('../../content/lares_framework/resources/thesaurus.xml')/tei:TEI/tei:teiHeader/tei:encodingDesc/tei:classDecl/tei:taxonomy/tei:category[not(ancestor::tei:category)][descendant::tei:category[@xml:id=$submarker]]/tei:gloss[@xml:lang='en']"/>-->
+      <field name="realm_submarker">
+        <!--<xsl:value-of select="$thesaurus"/>-->
+        <xsl:value-of select="upper-case(substring(.,1,1))" />
+        <xsl:value-of select="replace(substring(., 2), '_', ' ')" />
+      </field>
+    </xsl:for-each>
+  </xsl:template>
+  
   <!-- This template is called by the Kiln tei-to-solr.xsl as part of
        the main doc for the indexed file. Put any code to generate
        additional Solr field data (such as new facets) here. -->
@@ -95,6 +109,8 @@
     <xsl:call-template name="field_complete_edition"/>
     <xsl:call-template name="field_realm"/>
     <xsl:call-template name="field_realm_subtype"/>
+    <xsl:call-template name="field_realm_marker"/>
+    <xsl:call-template name="field_realm_submarker"/>
   </xsl:template>
   
   <xsl:template name="field_entry_type">
@@ -113,10 +129,6 @@
     <xsl:apply-templates mode="facet_complete_edition" select="/tei:TEI" />
   </xsl:template>
   
-  <!--<xsl:template name="field_field">
-    <xsl:apply-templates mode="facet_field" select="//tei:text/tei:body/tei:div[@type='edition']" />
-  </xsl:template>-->
-  
   <xsl:template name="field_realm">
     <xsl:apply-templates mode="facet_realm" select="//tei:text/tei:body/tei:div[@type='edition']" />
   </xsl:template>
@@ -124,5 +136,13 @@
     <xsl:template name="field_realm_subtype">
         <xsl:apply-templates mode="facet_realm_subtype" select="//tei:text/tei:body/tei:div[@type='edition']" />
     </xsl:template>
+  
+  <xsl:template name="field_realm_marker">
+    <xsl:apply-templates mode="facet_realm_marker" select="//tei:text/tei:body/tei:div[@type='edition']" />
+  </xsl:template>
+  
+  <xsl:template name="field_realm_submarker">
+    <xsl:apply-templates mode="facet_realm_submarker" select="//tei:text/tei:body/tei:div[@type='edition']" />
+  </xsl:template>
 
 </xsl:stylesheet>

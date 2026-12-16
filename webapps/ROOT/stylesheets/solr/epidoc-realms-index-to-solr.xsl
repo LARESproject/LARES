@@ -24,12 +24,14 @@
     <xsl:variable name="types" select="distinct-values(tokenize(normalize-space($type-values), '[\s;]+'))" />
     <add>
       <xsl:for-each select="$types">
-        <xsl:variable name="realm" select="." /> 
-        <xsl:variable name="item" select="$root//tei:rs[contains(concat(';', @type, ';'), concat(';', $realm, ';'))]" />
-        <xsl:for-each-group select="$item" group-by="concat(., '-', $realm, '-', @subtype)">
-          <xsl:variable name="specific-item" select="."/>
+        <xsl:variable name="realm-type" select="." /> 
+        <xsl:variable name="item" select="$root//tei:rs[contains(concat(';', @type, ';'), concat(';', $realm-type, ';'))]" />
+        <xsl:for-each-group select="$item" group-by="concat(., '-', $realm-type, '-', @subtype, '-', @key, '-', @n)">
           <xsl:variable name="subtype" select="@subtype"/>
-            <xsl:for-each select="$realm">
+          <xsl:variable name="marker" select="@key"/>
+          <xsl:variable name="submarker" select="@n"/>
+          <xsl:variable name="element" select="."/>
+            <xsl:for-each select="$realm-type">
           <doc>
             <field name="document_type">
               <xsl:value-of select="$subdirectory" />
@@ -39,7 +41,7 @@
             </field>
             <xsl:call-template name="field_file_path" />
             <field name="index_item_name">
-              <xsl:value-of select="replace($realm, '_', ' ')" />
+              <xsl:value-of select="replace($realm-type, '_', ' ')" />
             </field>
               <xsl:for-each select="tokenize(normalize-space($subtype), '[\s;]+')">
                   <field name="index_item_type">
@@ -51,8 +53,28 @@
                       <xsl:value-of select="''" />
                   </field>
               </xsl:if>
+              <xsl:for-each select="tokenize(normalize-space($marker), '[\s;]+')">
+                <field name="index_marker">
+                  <xsl:value-of select="replace(., '_', ' ')" />
+                </field>
+              </xsl:for-each>
+              <xsl:if test="not($marker)">
+                <field name="index_marker">
+                  <xsl:value-of select="''" />
+                </field>
+              </xsl:if>
+              <xsl:for-each select="tokenize(normalize-space($submarker), '[\s;]+')">
+                <field name="index_submarker">
+                  <xsl:value-of select="replace(., '_', ' ')" />
+                </field>
+              </xsl:for-each>
+              <xsl:if test="not($submarker)">
+                <field name="index_submarker">
+                  <xsl:value-of select="''" />
+                </field>
+              </xsl:if>
             <field name="index_attested_form">
-              <xsl:value-of select="$specific-item" />
+              <xsl:value-of select="$element" />
             </field>
             <xsl:apply-templates select="current-group()" />
           </doc>

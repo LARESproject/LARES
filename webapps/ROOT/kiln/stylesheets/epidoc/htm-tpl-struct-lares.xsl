@@ -23,19 +23,15 @@
             <xsl:text>)</xsl:text>
             <xsl:if test="position()!=last()"><xsl:text>; </xsl:text></xsl:if>
           </xsl:for-each>
-        </p>
+      </p>
 
       <p id="toggle_buttons"><b>Show/hide: </b>
-        <button class="links _links" id="toggle_links">links</button>
-        <button class="practice" id="toggle_practice">practice</button>
-        <button class="belief" id="toggle_belief">belief</button>
-        <button class="fiction" id="toggle_fiction">fiction</button>
-        <button class="sign" id="toggle_sign">sign</button>
-        <button class="sense" id="toggle_sense">sense</button>
-        <button class="speech" id="toggle_speech">speech</button>
-        <button class="systems" id="toggle_systems">systems</button>
-        <button class="instruments" id="toggle_instruments">instruments</button>
-        <button class="structures" id="toggle_structures">structures</button>
+        <button class="links _links" id="toggle_links">Links</button>
+        <button class="human_agents" id="toggle_human_agents">Human agents</button>
+        <button class="superhuman_agents" id="toggle_superhuman_agents">Superhuman agents</button>
+        <button class="activities" id="toggle_activities">Activities</button>
+        <button class="spaces" id="toggle_spaces">Spaces</button>
+        <button class="institutions" id="toggle_institutions">Institutions</button>
       </p>
       
       <script>
@@ -61,56 +57,32 @@
          });
          
          $(document).ready(function(){
-         $("#toggle_practice").click(function(){
-         $(".practice").toggleClass("_practice");
+         $("#toggle_human_agents").click(function(){
+         $(".human_agents").toggleClass("_human_agents");
          });
          });
          
          $(document).ready(function(){
-         $("#toggle_belief").click(function(){
-         $(".belief").toggleClass("_belief");
+         $("#toggle_superhuman_agents").click(function(){
+         $(".superhuman_agents").toggleClass("_superhuman_agents");
          });
          });
          
          $(document).ready(function(){
-         $("#toggle_fiction").click(function(){
-         $(".fiction").toggleClass("_fiction");
+         $("#toggle_activities").click(function(){
+         $(".activities").toggleClass("_activities");
          });
          });
          
          $(document).ready(function(){
-         $("#toggle_sign").click(function(){
-         $(".sign").toggleClass("_sign");
+         $("#toggle_spaces").click(function(){
+         $(".spaces").toggleClass("_spaces");
          });
          });
          
          $(document).ready(function(){
-         $("#toggle_sense").click(function(){
-         $(".sense").toggleClass("_sense");
-         });
-         });
-         
-         $(document).ready(function(){
-         $("#toggle_speech").click(function(){
-         $(".speech").toggleClass("_speech");
-         });
-         });
-         
-         $(document).ready(function(){
-         $("#toggle_systems").click(function(){
-         $(".systems").toggleClass("_systems");
-         });
-         });
-         
-         $(document).ready(function(){
-         $("#toggle_instruments").click(function(){
-         $(".instruments").toggleClass("_instruments");
-         });
-         });
-         
-         $(document).ready(function(){
-         $("#toggle_structures").click(function(){
-         $(".structures").toggleClass("_structures");
+         $("#toggle_institutions").click(function(){
+         $(".institutions").toggleClass("_institutions");
          });
          });
          
@@ -120,6 +92,79 @@
          });
          });
        </script>
+
+      <xsl:if test="//t:div[@type='edition']//t:rs[.!='']">
+        <div id="keywords">
+          <xsl:variable name="doc_types">
+            <xsl:for-each select="//t:div[@type='edition']//t:rs[@type!='']">
+              <xsl:value-of select="lower-case(translate(@type, '#', ''))"/><xsl:if test="position()!=last()"><xsl:text> </xsl:text></xsl:if>
+            </xsl:for-each>
+          </xsl:variable>
+          <xsl:variable name="unique_types" select="distinct-values(tokenize($doc_types, '[\s;]+'))"/>
+          <xsl:variable name="sorted_types"><xsl:for-each select="$unique_types"><xsl:sort/><xsl:value-of select="replace(., '_', ' ')"/><xsl:if test="position()!=last()"><xsl:text>, </xsl:text></xsl:if></xsl:for-each></xsl:variable>
+
+          <xsl:variable name="doc_subtypes">
+            <xsl:for-each select="//t:div[@type='edition']//t:rs[@subtype!='']">
+              <xsl:value-of select="lower-case(translate(@subtype, '#', ''))"/><xsl:if test="position()!=last()"><xsl:text> </xsl:text></xsl:if>
+            </xsl:for-each>
+          </xsl:variable>
+          <xsl:variable name="unique_subtypes" select="distinct-values(tokenize($doc_subtypes, '[\s;]+'))"/>
+          <xsl:variable name="sorted_subtypes"><xsl:for-each select="$unique_subtypes"><xsl:sort/><xsl:value-of select="replace(., '_', ' ')"/><xsl:if test="position()!=last()"><xsl:text>, </xsl:text></xsl:if></xsl:for-each></xsl:variable>
+
+          <xsl:variable name="doc_markers">
+            <xsl:for-each select="//t:div[@type='edition']//t:rs[@key!='']">
+              <xsl:value-of select="lower-case(translate(@key, '#', ''))"/><xsl:if test="position()!=last()"><xsl:text> </xsl:text></xsl:if>
+            </xsl:for-each>
+          </xsl:variable>
+          <xsl:variable name="unique_markers" select="distinct-values(tokenize($doc_markers, '[\s;]+'))"/>
+          <xsl:variable name="sorted_markers"><xsl:for-each select="$unique_markers"><xsl:sort/><xsl:value-of select="replace(., '_', ' ')"/><xsl:if test="position()!=last()"><xsl:text>, </xsl:text></xsl:if></xsl:for-each></xsl:variable>
+
+          <xsl:variable name="doc_submarkers">
+            <xsl:for-each select="//t:div[@type='edition']//t:rs[@n!='']">
+              <xsl:value-of select="lower-case(translate(@n, '#', ''))"/><xsl:if test="position()!=last()"><xsl:text> </xsl:text></xsl:if>
+            </xsl:for-each>
+          </xsl:variable>
+          <xsl:variable name="unique_submarkers" select="distinct-values(tokenize($doc_submarkers, '[\s;]+'))"/>
+          <xsl:variable name="sorted_submarkers"><xsl:for-each select="$unique_submarkers"><xsl:sort/><xsl:value-of select="replace(., '_', ' ')"/><xsl:if test="position()!=last()"><xsl:text>, </xsl:text></xsl:if></xsl:for-each></xsl:variable>
+
+          <xsl:variable name="doc_elements">
+            <xsl:for-each select="//t:div[@type='edition']//t:rs[.!='']">
+              <xsl:value-of select="replace(normalize-space(.), ' ', '_')"/><xsl:if test="position()!=last()"><xsl:text> </xsl:text></xsl:if>
+            </xsl:for-each>
+          </xsl:variable>
+          <xsl:variable name="unique_elements" select="distinct-values(tokenize($doc_elements, '[\s;]+'))"/>
+          <xsl:variable name="sorted_elements"><xsl:for-each select="$unique_elements"><xsl:sort/><xsl:value-of select="replace(., '_', ' ')"/><xsl:if test="position()!=last()"><xsl:text>, </xsl:text></xsl:if></xsl:for-each></xsl:variable>
+
+          <p>
+            <b><i18n:text i18n:key="epidoc-xslt-lares-realms">Realms</i18n:text>: </b>
+            
+          <xsl:if test="$sorted_types!=''">
+              <br/><b><i18n:text i18n:key="epidoc-xslt-lares-realms-items">- Items</i18n:text>: </b>
+              <xsl:value-of select="$sorted_types"/><xsl:text>.</xsl:text>
+          </xsl:if>
+
+          <xsl:if test="$sorted_subtypes!=''">
+              <br/><b><i18n:text i18n:key="epidoc-xslt-lares-realms-main-categories">- Main categories</i18n:text>: </b>
+              <xsl:value-of select="$sorted_subtypes"/><xsl:text>.</xsl:text>
+          </xsl:if>
+
+          <xsl:if test="$sorted_markers!=''">
+              <br/><b><i18n:text i18n:key="epidoc-xslt-lares-realms-conceptual-markers">- Conceptual markers</i18n:text>: </b>
+              <xsl:value-of select="$sorted_markers"/><xsl:text>.</xsl:text>
+          </xsl:if>
+
+          <xsl:if test="$sorted_submarkers!=''">
+              <br/><b><i18n:text i18n:key="epidoc-xslt-lares-realms-submarkers">- Submarkers</i18n:text>: </b>
+              <xsl:value-of select="$sorted_submarkers"/><xsl:text>.</xsl:text>
+          </xsl:if>
+
+          <xsl:if test="$sorted_elements!=''">
+              <br/><b><i18n:text i18n:key="epidoc-xslt-lares-realms-elements">- Elements</i18n:text>: </b>
+              <xsl:value-of select="$sorted_elements"/><xsl:text>.</xsl:text>
+            </xsl:if>
+          </p>
+        </div>
+      </xsl:if>
     </div>
     
 
@@ -138,20 +183,6 @@
       </xsl:variable>
       <xsl:apply-templates select="$apptxt" mode="sqbrackets"/>
     </div>
-
-    <xsl:if test="//t:div[@type='edition']//t:rs[@key!='']">
-      <div id="keywords">
-        <xsl:variable name="doc_keys">
-          <xsl:for-each select="//t:div[@type='edition']//t:rs[@key!='']">
-            <xsl:value-of select="lower-case(translate(@key, '#', ''))"/><xsl:if test="position()!=last()"><xsl:text> </xsl:text></xsl:if>
-          </xsl:for-each>
-        </xsl:variable>
-        <xsl:variable name="unique_keys" select="distinct-values(tokenize($doc_keys, '\s+?'))"/>
-        <xsl:variable name="sorted_keys"><xsl:for-each select="$unique_keys"><xsl:sort/><xsl:value-of select="replace(., '_', ' ')"/><xsl:if test="position()!=last()"><xsl:text>, </xsl:text></xsl:if></xsl:for-each></xsl:variable>
-        <p><b><i18n:text i18n:key="epidoc-xslt-lares-keywords">Keywords</i18n:text>: </b>
-          <xsl:value-of select="$sorted_keys"/><xsl:text>.</xsl:text></p>
-      </div>
-    </xsl:if>
     
     <div id="bibliography">
       <xsl:if test="//t:div[@type = 'bibliography']/t:p/node()">
@@ -230,10 +261,10 @@
       <a class="links" href="{concat('https://logeion.uchicago.edu/', @lemma)}" target="_blank"><b> ➚</b></a> 
   </xsl:template>
 
-  <xsl:template priority="20" match="t:rs[@key][ancestor::t:div[@type='edition']]">
+  <xsl:template priority="20" match="t:rs[@type][ancestor::t:div[@type='edition']]">
     <span class="popup_box">
-      <span class="{@key}"><b><xsl:apply-templates/></b></span>
-      <span class="popup"><xsl:value-of select="replace(@key, ' ', ', ')"/></span>
+      <span class="{lower-case(replace(@type, ';', ' '))}"><b><xsl:apply-templates/></b></span>
+      <span class="popup"><xsl:value-of select="replace(replace(@type, ';', ', '), '_', ' ')"/></span>
     </span>
     <a class="links" href="../indices/epidoc/realms.html#{replace(normalize-space(.), ' ', '_')}" target="_blank"><b> ➚</b></a>
   </xsl:template>

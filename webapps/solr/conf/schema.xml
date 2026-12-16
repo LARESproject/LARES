@@ -147,6 +147,10 @@
      multiValued="true" stored="true" required="false" />
    <field name="realm_subtype" type="string" indexed="true"
          multiValued="true" stored="true" required="false" />
+   <field name="realm_marker" type="string" indexed="true"
+         multiValued="true" stored="true" required="false" />
+   <field name="realm_submarker" type="string" indexed="true"
+         multiValued="true" stored="true" required="false" />
    <field name="support_material" type="string" indexed="true"
           multiValued="true" stored="true" required="false" />
    <field name="found_provenance" type="string" indexed="true"
@@ -185,6 +189,10 @@
      multiValued="false" required="false" type="string" />
    <field name="index_type" stored="true" indexed="true"
      multiValued="false" required="false" type="string" />
+   <field name="index_marker" stored="true" indexed="true"
+          multiValued="true" required="false" type="string" />
+   <field name="index_submarker" stored="true" indexed="true"
+          multiValued="true" required="false" type="string" />
    <field name="index_attested_form" stored="true" indexed="true"
      multiValued="false" required="false" type="string" />
    <field name="origin_date_evidence" required="false" indexed="true"
