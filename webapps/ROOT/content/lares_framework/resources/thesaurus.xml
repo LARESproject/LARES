@@ -15,6 +15,7 @@
     </fileDesc>
     <encodingDesc>
       <classDecl>
+        <!-- DEPRECATED -->
         <taxonomy xml:id="thesaurus">
           <category xml:id="representation" n="1">
             <gloss xml:lang="it">Rappresentazione</gloss> <!-- Field = Dominio -->
